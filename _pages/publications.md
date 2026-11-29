@@ -78,7 +78,7 @@ nav_order: 1
 
 <ol class="pub-list" start="20">
 
-<li><span class="pub-au"><strong>W. Zhu</strong>*.</span> <span class="pub-ti">Theorem (1+1.73307428661835795213) on the Goldbach Conjecture.</span> <span class="pub-ve">Preprint, Zenodo, doi:10.5281/zenodo.24653682 (29 November 2026). 90 pp.</span> <span class="pub-lk"><a href="/papers/goldbach-1plus-a/" target="_blank" rel="noopener">preprint</a><a href="https://doi.org/10.5281/zenodo.24653682" target="_blank" rel="noopener">Zenodo</a></span></li>
+<li><span class="pub-au"><strong>W. Zhu</strong>*.</span> <span class="pub-ti">Theorem (1+1.73307428661835795213) on the Goldbach Conjecture.</span> <span class="pub-ve">Preprint, arXiv version coming soon (2026).</span></li>
 
 </ol>
 
