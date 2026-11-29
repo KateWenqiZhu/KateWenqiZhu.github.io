@@ -10,7 +10,7 @@ nav_order: 1
 
 <div class="pub-condensed">
 
-<p class="pub-lead"><strong class="pub-count">24</strong> manuscripts, publications and preprints: <strong class="pub-count">11</strong> published or accepted, <strong class="pub-count">6</strong> under review or revision, <strong class="pub-count">7</strong> manuscripts available below.</p>
+<p class="pub-lead"><strong class="pub-count">25</strong> manuscripts, publications and preprints: <strong class="pub-count">11</strong> published or accepted, <strong class="pub-count">6</strong> under review or revision, <strong class="pub-count">8</strong> manuscripts and preprints available below.</p>
 
 <p class="pub-note">Some papers list authors in alphabetical order. <strong><span class="pub-author-mark">*</span> denotes lead / corresponding author / author with major contribution.</strong></p>
 
@@ -74,9 +74,17 @@ nav_order: 1
 
 </ol>
 
-<h2 class="pub-group">Machine Learning, AI and Applications</h2>
+<h2 class="pub-group">Analytic number theory</h2>
 
 <ol class="pub-list" start="20">
+
+<li><span class="pub-au"><strong>W. Zhu</strong>*.</span> <span class="pub-ti">Theorem (1+1.73307428661835795213) on the Goldbach Conjecture.</span> <span class="pub-ve">Preprint, Zenodo, doi:10.5281/zenodo.24653682 (29 November 2026). 90 pp.</span> <span class="pub-lk"><a href="/papers/goldbach-1plus-a/main.pdf" target="_blank" rel="noopener">preprint</a><a href="https://doi.org/10.5281/zenodo.24653682" target="_blank" rel="noopener">Zenodo</a><a href="/papers/goldbach-1plus-a/release.zip" target="_blank" rel="noopener">certificate and code</a></span></li>
+
+</ol>
+
+<h2 class="pub-group">Machine Learning, AI and Applications</h2>
+
+<ol class="pub-list" start="21">
 
 <li><span class="pub-au"><strong>W. Zhu</strong>* and C. Cartis.</span> <span class="pub-ti">Learning regularization-aware sum-of-squares certificates.</span> <span class="pub-ve">WiML Workshop at NeurIPS 2026, Paris (accepted).</span> <span class="pub-lk"></span></li>
 
@@ -92,7 +100,7 @@ nav_order: 1
 
 <h2 class="pub-group">Manuscripts in preparation and work in progress</h2>
 
-<ol class="pub-list" start="25">
+<ol class="pub-list" start="26">
 
 <li><span class="pub-au">C. Cartis, T. Lyons, B. Walker and <strong>W. Zhu</strong>.</span> <span class="pub-ti">Certified global optimization via higher-order Lipschitz branch-and-bound with local sum-of-squares certificates.</span> <span class="pub-ve">Work in progress (2027).</span> <span class="pub-lk"></span></li>
 
