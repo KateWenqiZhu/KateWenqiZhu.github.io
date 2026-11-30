@@ -78,7 +78,7 @@ nav_order: 1
 
 <ol class="pub-list" start="20">
 
-<li><span class="pub-au"><strong>W. Zhu</strong>*.</span> <span class="pub-ti">Theorem (1+1.73307428661835795213) on the Goldbach Conjecture.</span> <span class="pub-ve">Preprint, arXiv version coming soon (2026).</span></li>
+<li><span class="pub-au"><strong>W. Zhu</strong>*.</span> <span class="pub-ti">Theorem (1+1.70845) on the Goldbach Conjecture and Theorem (1−1.67293) on the Twin Prime Conjecture.</span> <span class="pub-ve">Preprint, version 2 (2026). <a href="https://doi.org/10.5281/zenodo.24690767">Zenodo</a>.</span></li>
 
 </ol>
 
